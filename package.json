@@ -6,9 +6,6 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
-  "dependencies": {
-    "msedge-tts": "^1.3.4"
-  },
   "devDependencies": {
     "wrangler": "^4.0.0"
   }
